@@ -1,0 +1,11 @@
+# Git
+.git/
+.gitignore
+
+# Локальні файли
+.env
+*.json
+
+# Налаштування IDE
+.vscode/
+.idea/
